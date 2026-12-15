@@ -102,8 +102,8 @@ export const PERSONAL_INFO: PersonalInfo = {
   github: 'https://github.com/meghnathvarande2-oss',
   githubUsername: 'meghnathvarande2-oss',
   hasResumePdf: true,
-  resumePdfPath: '/Meghnath-Varande-Resume.pdf',
-  profilePhotoPath: '/profile.jpg',
+  resumePdfPath: './Meghnath-Varande-Resume.pdf',
+  profilePhotoPath: './profile.jpg',
 };
 
 export const ABOUT_PARAGRAPHS: string[] = [
