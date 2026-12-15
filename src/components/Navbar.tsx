@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import { AiMark } from './AiMark';
 
 export type NavSectionId =
   | 'home'
@@ -118,7 +119,7 @@ export function Navbar({
           >
             <div>
               <div className="mobile-drawer-header">
-                <span className="mobile-drawer-logo">&lt;MENU/&gt;</span>
+                <span className="mobile-drawer-logo"><AiMark size={25} /> MENU</span>
                 <button
                   type="button"
                   onClick={onCloseMobile}

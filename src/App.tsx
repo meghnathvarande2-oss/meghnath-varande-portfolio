@@ -19,7 +19,7 @@ const SECTION_IDS: NavSectionId[] = [
 ];
 
 export default function App() {
-  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const [theme, setTheme] = useState<'light' | 'dark'>('dark');
   const [activeSection, setActiveSection] = useState<NavSectionId>('home');
   const [mobileOpen, setMobileOpen] = useState(false);
 
