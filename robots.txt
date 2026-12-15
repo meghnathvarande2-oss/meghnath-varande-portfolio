@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meghnathvarande2-oss.github.io/meghnath-varande-portfolio/sitemap.xml
