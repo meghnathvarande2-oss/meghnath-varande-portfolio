@@ -286,7 +286,7 @@ p {
 }
 
 [data-theme='dark'] .text-gradient-olive {
-  background: linear-gradient(135deg, #9bd8e5 0%, #8bab2a 55%, #3263a6 100%);
+  background: linear-gradient(135deg, #d7f4ff 0%, #71dce2 55%, #4b9fd0 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -309,14 +309,7 @@ p {
 }
 
 [data-theme='dark'] .text-gradient-shimmer {
-  background: linear-gradient(
-    90deg,
-    #7da122 0%,
-    #a8cb48 32%,
-    #e2f1b4 50%,
-    #a8cb48 68%,
-    #7da122 100%
-  );
+  background: linear-gradient(90deg, #45c7d2 0%, #92efe5 32%, #f1ffff 50%, #74d2dc 68%, #45c7d2 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -762,12 +755,12 @@ p {
 }
 
 [data-theme='dark'] .hero-role-extrude {
-  color: #cfe394;
+  color: #a5f3e6;
   text-shadow:
     0 1px 0 #112541,
-    0 2px 0 #1f2b02,
-    0 3px 0 #151e01,
-    0 0 22px rgba(52, 182, 202, 0.65),
+    0 2px 0 #0b1728,
+    0 3px 0 #07101e,
+    0 0 22px rgba(76, 217, 212, 0.5),
     0 8px 18px rgba(0, 0, 0, 0.55);
 }
 
