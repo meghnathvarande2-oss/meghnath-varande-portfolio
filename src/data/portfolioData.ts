@@ -65,7 +65,8 @@ export interface CertificationItem {
     | 'google-simplilearn'
     | 'microsoft'
     | 'openai'
-    | 'amd';
+    | 'amd'
+    | 'forage';
   credentialUrl?: string;
   statusLabel: string;
   issuedDate?: string;
@@ -147,7 +148,7 @@ export const INTERNSHIP_SELECTION = {
   title: 'Data Analytics Job Simulation',
   organization: 'Deloitte Australia · Forage',
   status: 'Completed · December 2026',
-  repoUrl: '',
+  credentialUrl: 'https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69e0f86987ffe431beab18d3_1796703796657_completion_certificate.pdf',
   summary:
     'Completed business-focused data analysis and forensic technology tasks using Excel and Tableau. Classified and analyzed data, identified patterns, and created a Tableau dashboard to communicate findings.',
 };
@@ -177,16 +178,18 @@ export const PROJECTS: ProjectItem[] = [
 ];
 
 export const PRIMARY_CERTIFICATIONS: CertificationItem[] = [
-  { id: 'openai-foundations', title: 'AI Foundations Learning Path', issuer: 'OpenAI Academy', issuerKey: 'openai', statusLabel: 'Completed' },
+  { id: 'openai-foundations', title: 'AI Foundations Learning Path', issuer: 'OpenAI Academy', issuerKey: 'openai', credentialUrl: 'https://oaiacademy.credential.net/9f2b7c06-fcfd-4bd1-9cdc-d3a6240d22ec#acc.uF4iSTBJ', statusLabel: 'View Credential' },
   { id: 'anthropic-fluency', title: 'AI Fluency for Students', issuer: 'Anthropic', issuerKey: 'anthropic', statusLabel: 'Completed' },
-  { id: 'kaggle-python', title: 'Python', issuer: 'Kaggle', issuerKey: 'kaggle', statusLabel: 'Completed' },
+  { id: 'kaggle-python', title: 'Python', issuer: 'Kaggle', issuerKey: 'kaggle', credentialUrl: 'https://www.kaggle.com/learn/certification/meghnathvarande/python', statusLabel: 'View Credential' },
   { id: 'microsoft-ai-tasks', title: 'Use AI for Everyday Tasks', issuer: 'Microsoft', issuerKey: 'microsoft', statusLabel: 'Completed' },
+  { id: 'deloitte-job-simulation', title: 'Data Analytics Job Simulation', issuer: 'Deloitte Australia · Forage', issuerKey: 'forage', credentialUrl: 'https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69e0f86987ffe431beab18d3_1796703796657_completion_certificate.pdf', statusLabel: 'View Certificate' },
 ];
 
 export const ADDITIONAL_CERTIFICATIONS: {
   issuer: string;
   issuerKey: 'ibm' | 'microsoft' | 'coursera' | 'tcs' | 'hp';
   title: string;
+  credentialUrl?: string;
   issuedDate?: string;
 }[] = [
   { issuer: 'IBM SkillsBuild', issuerKey: 'ibm', title: 'Foundations in Generative AI' },

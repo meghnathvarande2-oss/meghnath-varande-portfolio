@@ -269,9 +269,16 @@ export function Certifications() {
                     {item.issuer}
                     {item.issuedDate ? ` · ${item.issuedDate}` : ''}
                   </span>
-                  <h3 style={{ fontSize: '0.9rem', fontWeight: 600, lineHeight: 1.38 }}>
-                    {item.title}
-                  </h3>
+                  {item.credentialUrl ? (
+                    <a href={item.credentialUrl} target="_blank" rel="noopener noreferrer" className="text-action-btn">
+                      <span>{item.title}</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  ) : (
+                    <h3 style={{ fontSize: '0.9rem', fontWeight: 600, lineHeight: 1.38 }}>
+                      {item.title}
+                    </h3>
+                  )}
                 </div>
               </article>
             ))}

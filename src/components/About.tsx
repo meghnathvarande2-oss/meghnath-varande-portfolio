@@ -132,7 +132,7 @@ export function About() {
           >
             <div>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem' }}>
-                <span className="eyebrow">Internship Selection</span>
+                <span className="eyebrow">Applied Learning</span>
                 <Award size={18} style={{ color: 'var(--olive)' }} />
               </div>
 
@@ -163,12 +163,12 @@ export function About() {
               }}
             >
               <a
-                href={INTERNSHIP_SELECTION.repoUrl}
+                href={INTERNSHIP_SELECTION.credentialUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-action-btn"
               >
-                <span>View datheonproject on GitHub</span>
+                <span>View Deloitte Certificate</span>
                 <ExternalLink size={14} />
               </a>
             </div>

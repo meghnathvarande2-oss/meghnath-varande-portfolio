@@ -5,6 +5,7 @@ export type CertIssuerKey =
   | 'microsoft'
   | 'openai'
   | 'amd'
+  | 'forage'
   | 'ibm'
   | 'coursera'
   | 'tcs'
@@ -57,6 +58,13 @@ export function CertIssuerLogo({ issuerKey, size = 22 }: { issuerKey: CertIssuer
           <path d="M12 2.75a4.5 4.5 0 0 1 3.9 2.25l4.2 7.27a4.5 4.5 0 0 1 0 4.5l-4.2 7.27a4.5 4.5 0 0 1-3.9 2.25" transform="scale(0.82) translate(2.6, 2.2)" />
           <circle cx="12" cy="12" r="8.2" strokeDasharray="5 3" />
           <circle cx="12" cy="12" r="3.2" />
+        </svg>
+      );
+    case 'forage':
+      return (
+        <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#3B236E" />
+          <text x="12" y="15.6" textAnchor="middle" fill="#ffffff" fontSize="8" fontFamily="Sora, sans-serif" fontWeight="800">F</text>
         </svg>
       );
     case 'amd':
