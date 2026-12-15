@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#415B06" />
+    <meta
+      name="description"
+      content="Portfolio of Meghnath Varande — Aspiring AI/ML Developer, Python Developer, and Software Development Enthusiast pursuing a Diploma in Artificial Intelligence and Machine Learning at AITRC, Vita."
+    />
+    <meta name="author" content="Meghnath Varande" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Meghnath Varande — Aspiring AI/ML Developer" />
+    <meta
+      property="og:description"
+      content="Building practical projects, exploring Artificial Intelligence, and developing software solutions through continuous learning."
+    />
+    <meta property="og:image" content="./public/profile.jpg" />
+    <title>Meghnath Varande — Aspiring AI/ML Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/portfolio.css" />
+  </head>
+  <body>
+    <div class="canvas-container" aria-hidden="true"><canvas id="particle-canvas"></canvas></div>
+    <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="navbar-inner">
+        <div class="navbar-pill" role="menubar">
+          <a href="#home" role="menuitem" class="nav-link is-active" data-nav="home">Home</a>
+          <a href="#about" role="menuitem" class="nav-link" data-nav="about">About</a>
+          <a href="#skills" role="menuitem" class="nav-link" data-nav="skills">Skills</a>
+          <a href="#projects" role="menuitem" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#certifications" role="menuitem" class="nav-link" data-nav="certifications">Credentials</a>
+          <a href="#contact" role="menuitem" class="nav-link" data-nav="contact">Contact</a>
+          <a
+            href="./public/Meghnath-Varande-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-resume-btn"
+            role="menuitem"
+            style="text-decoration:none"
+          >Resume</a>
+        </div>
+
+        <div class="navbar-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-square-btn"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Switch to dark mode"
+          ></button>
+          <button
+            type="button"
+            id="mobile-menu-open"
+            class="icon-square-btn mobile-menu-trigger"
+            aria-label="Toggle mobile menu"
+            aria-expanded="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div id="mobile-drawer-root" hidden>
+      <div class="mobile-backdrop" id="mobile-backdrop"></div>
+      <aside class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div>
+          <div class="mobile-drawer-header">
+            <span class="mobile-drawer-logo">&lt;MENU/&gt;</span>
+            <button type="button" id="mobile-menu-close" class="icon-square-btn" aria-label="Close mobile menu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+          <div class="mobile-drawer-links" id="mobile-drawer-links"></div>
+        </div>
+        <div class="mobile-drawer-footer">&copy; 2026 Meghnath Varande</div>
+      </aside>
+    </div>
+
+    <main class="main-content">
+      <!-- HERO -->
+      <section id="home" class="section section-hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy reveal-up is-visible">
+              <span class="eyebrow">Aspiring AI &amp; ML Developer</span>
+              <h1 class="hero-title">
+                <span class="text-gradient-olive" style="display:block">Meghnath</span>
+                <span class="text-gradient-olive" style="display:block">Varande</span>
+                <span class="text-gradient-shimmer" style="display:block">AI &amp; ML</span>
+                <span class="text-gradient-shimmer" style="display:block">Developer</span>
+              </h1>
+              <div class="hero-role-cycler" aria-live="polite">
+                <span id="hero-role-text" class="hero-role-extrude">Aspiring AI/ML Developer</span>
+              </div>
+              <p class="hero-subtitle">Building practical projects, exploring Artificial Intelligence, and developing software solutions through continuous learning.</p>
+              <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">
+                  <span>Explore My Projects</span>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/meghnathvarande2-oss" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  <span>View My GitHub</span>
+                </a>
+              </div>
+              <div class="hero-quick-links">
+                <a href="./public/Meghnath-Varande-Resume.pdf" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                  <span>Download Resume</span>
+                </a>
+                <a href="#contact" class="hero-social-pill">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Contact Me</span>
+                </a>
+                <a href="https://www.linkedin.com/in/meghnath-varande" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn Profile</span>
+                </a>
+              </div>
+            </div>
+
+            <aside class="hero-panel glass-strong card-3d reveal-up is-visible">
+              <div class="avatar-ring">
+                <div class="avatar-inner">
+                  <img src="./public/profile.jpg" alt="Meghnath Varande" class="avatar-photo" />
+                </div>
+              </div>
+              <div class="hero-highlights">
+                <span class="eyebrow" style="font-size:0.68rem">Quick Highlights</span>
+                <ul class="highlights-list">
+                  <li>- Diploma in AI &amp; ML at AITRC, Vita (Aug 2025 – Apr 2028)</li>
+                  <li>- Officially selected — Python Developer Intern, Datheon</li>
+                  <li>- Hands-on with Python, NumPy, Pandas, OpenAI API, C, C++, Java &amp; SQL</li>
+                </ul>
+              </div>
+              <div class="stats-grid">
+                <div class="stat-box"><div class="stat-value">9</div><div class="stat-label">Projects</div></div>
+                <div class="stat-box"><div class="stat-value">93%</div><div class="stat-label">SSC Score</div></div>
+                <div class="stat-box"><div class="stat-value">Datheon</div><div class="stat-label">Selected</div></div>
+                <div class="stat-box"><div class="stat-value">AI / ML</div><div class="stat-label">Diploma</div></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <h2 class="section-heading section-heading-centered">About <span class="text-gradient-shimmer">Me</span></h2>
+          </div>
+
+          <div class="about-bento">
+            <article class="bento-tile glass card-3d tile-profile reveal-up" style="--stagger:0">
+              <span class="eyebrow">Profile</span>
+              <h3 style="margin-top:0.55rem;font-size:1.35rem">Meghnath Varande</h3>
+              <p style="margin-top:0.2rem;font-size:0.86rem;font-weight:600;color:var(--color-text-muted)">Aspiring Artificial Intelligence and Machine Learning Developer</p>
+              <p style="margin-top:0.9rem;font-size:0.88rem;color:var(--color-text-mid)">
+                I am an aspiring AI/ML Developer currently pursuing a Diploma in Artificial Intelligence and Machine Learning. I have a strong interest in Python programming, Machine Learning, Generative AI, Data Science, and Software Development. I have practical experience working with Python, NumPy, Pandas, C, C++, Java, SQL, HTML, and CSS, and have explored OpenAI API integration across multiple projects.
+              </p>
+              <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.5rem">
+                <span class="pill-tag">Patan, Maharashtra, India</span>
+                <span class="pill-tag pill-tag-solid">Diploma Student</span>
+              </div>
+            </article>
+
+            <article class="bento-tile glass card-3d tile-focus reveal-up" style="--stagger:1">
+              <h3 style="font-size:1.25rem">Technical Focus &amp; Career Goals</h3>
+              <p style="margin-top:0.65rem;font-size:0.9rem;color:var(--color-text-mid)">
+                I continuously improve my technical knowledge through online courses, certifications, hands-on projects, and practical experimentation. My long-term career goals are to become an AI Engineer and Software Developer, contribute to meaningful technology projects, and build useful AI-powered applications.
+              </p>
+              <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.55rem">
+                <span class="pill-tag">Python &amp; AI/ML</span>
+                <span class="pill-tag">Generative AI &amp; OpenAI API</span>
+                <span class="pill-tag">NumPy &amp; Pandas</span>
+                <span class="pill-tag">C / C++ / Java / SQL</span>
+                <span class="pill-tag">HTML &amp; CSS</span>
+              </div>
+              <div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--glass-border)">
+                <div class="eyebrow" style="font-size:0.72rem;letter-spacing:0.12em">Languages</div>
+                <div style="margin-top:0.65rem;display:flex;flex-wrap:wrap;gap:0.5rem">
+                  <span class="pill-tag"><strong>Marathi</strong> <span style="opacity:0.78">· Fluent</span></span>
+                  <span class="pill-tag"><strong>Hindi</strong> <span style="opacity:0.78">· Fluent</span></span>
+                  <span class="pill-tag"><strong>English</strong> <span style="opacity:0.78">· Intermediate</span></span>
+                  <span class="pill-tag"><strong>French</strong> <span style="opacity:0.78">· Beginner</span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-tile glass card-3d tile-internship reveal-up" style="--stagger:2">
+              <div>
+                <span class="eyebrow">Internship Selection</span>
+                <h3 style="margin-top:0.75rem;font-size:1.15rem;line-height:1.35">Selected — Python Developer Intern, Datheon</h3>
+                <div style="margin-top:0.65rem"><span class="pill-tag pill-tag-solid">Officially Selected</span></div>
+                <p style="margin-top:0.9rem;font-size:0.86rem;color:var(--color-text-mid)">
+                  Received official selection confirmation for a Python Developer internship at Datheon. Actively building Python fundamentals, OOP architecture, and data handling skills.
+                </p>
+              </div>
+              <div style="margin-top:1.25rem;padding-top:0.9rem;border-top:1px solid var(--glass-border)">
+                <a href="https://github.com/meghnathvarande2-oss/datheonproject" target="_blank" rel="noopener noreferrer" class="text-action-btn">View datheonproject on GitHub ↗</a>
+              </div>
+            </article>
+
+            <div class="bento-tile glass card-3d tile-location reveal-up" style="--stagger:3">
+              <svg viewBox="0 0 360 280" style="width:100%;height:100%;display:block" role="img" aria-label="Patan, Maharashtra coordinates">
+                <defs>
+                  <linearGradient id="mapBgPreview" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="rgba(65, 91, 6, 0.18)"/>
+                    <stop offset="100%" stop-color="rgba(139, 171, 42, 0.08)"/>
+                  </linearGradient>
+                </defs>
+                <rect width="360" height="280" fill="url(#mapBgPreview)"/>
+                <g stroke="rgba(65, 91, 6, 0.16)" stroke-width="1" fill="none">
+                  <path d="M0 55 Q 120 30, 240 70 T 360 48"/>
+                  <path d="M0 135 Q 140 168, 260 115 T 360 155"/>
+                  <path d="M0 215 Q 100 190, 220 225 T 360 205"/>
+                  <path d="M60 0 L 85 280"/>
+                  <path d="M180 0 L 168 280"/>
+                  <path d="M290 0 L 308 280"/>
+                </g>
+                <circle cx="176" cy="136" r="34" fill="rgba(106, 140, 26, 0.18)"/>
+                <circle cx="176" cy="136" r="18" fill="rgba(65, 91, 6, 0.25)"/>
+                <path d="M176 114c-7.7 0-14 6.3-14 14 0 9.9 14 24 14 24s14-14.1 14-24c0-7.7-6.3-14-14-14z" fill="#415b06" stroke="#faf6f0" stroke-width="2.2"/>
+                <circle cx="176" cy="128" r="4.5" fill="#faf6f0"/>
+                <text x="176" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="JetBrains Mono, monospace" font-weight="600">17.37° N, 73.90° E</text>
+              </svg>
+              <span class="location-badge" style="left:0.85rem;display:inline-flex;align-items:center;gap:0.3rem">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                PATAN, IN
+              </span>
+              <a href="https://www.openstreetmap.org/?mlat=17.37&mlon=73.90#map=12/17.37/73.90" target="_blank" rel="noopener noreferrer" class="location-badge" style="right:0.85rem;text-decoration:none">GMT+5:30 · Map ↗</a>
+            </div>
+
+            <article class="bento-tile glass card-3d tile-education reveal-up" style="--stagger:4">
+              <div>
+                <span class="eyebrow">Education</span>
+                <div style="margin-top:0.9rem;display:flex;flex-direction:column;gap:1.25rem">
+                  <div>
+                    <h4 style="font-size:0.98rem;line-height:1.35">Diploma in Artificial Intelligence and Machine Learning</h4>
+                    <p style="margin-top:0.25rem;font-size:0.82rem;color:var(--color-text-mid)">Adarsh Institute of Technology and Research Centre (AITRC)</p>
+                    <p style="font-size:0.78rem;color:var(--color-text-muted)">Vita, Maharashtra, India · Aug 2025 – Apr 2028 (Expected)</p>
+                    <p style="font-size:0.78rem;color:var(--color-text-muted);margin-top:0.15rem">Second Year · Third Semester</p>
+                    <div style="margin-top:0.5rem"><span class="pill-tag pill-tag-solid">Pursuing</span></div>
+                  </div>
+                  <div style="padding-top:1rem;border-top:1px solid var(--glass-border)">
+                    <h4 style="font-size:0.98rem;line-height:1.35">Secondary School Certificate (SSC)</h4>
+                    <p style="margin-top:0.25rem;font-size:0.82rem;color:var(--color-text-mid)">Kai. Dnyanojirao Salunkhe High School, Patan</p>
+                    <p style="font-size:0.78rem;color:var(--color-text-muted)">Maharashtra State Board · Feb 2025</p>
+                    <div style="margin-top:0.5rem"><span class="pill-tag pill-tag-solid">93%</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <div class="section-heading-row">
+              <span class="eyebrow">Capabilities</span>
+              <h2 class="section-heading section-heading-centered">Technical <span class="text-gradient-shimmer">Skills</span></h2>
+            </div>
+            <p class="section-subtitle">Switch tabs directly inside the card to explore programming languages, web technologies, AI/ML concepts, tools, CS fundamentals, and professional skills.</p>
+          </div>
+          <article class="glass-strong skills-tabbed-card reveal-up" id="skills-tabbed-card"></article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <div class="section-heading-row">
+              <span class="eyebrow">Selected Work</span>
+              <h2 class="section-heading section-heading-centered">Featured <span class="text-gradient-shimmer">Projects</span></h2>
+            </div>
+            <p class="section-subtitle">Hands-on AI, data analysis, Python, and C programming projects. Scroll horizontally across the cards or filter by category.</p>
+          </div>
+          <div class="projects-scroll-controls reveal-up">
+            <div class="filter-bar" style="margin-bottom:0" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+            <div style="display:flex;align-items:center;gap:0.5rem">
+              <button type="button" id="projects-scroll-left" class="icon-square-btn" aria-label="Scroll projects left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" id="projects-scroll-right" class="icon-square-btn" aria-label="Scroll projects right">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="projects-scroll-track" id="projects-grid" aria-label="Scrollable project cards"></div>
+          <div style="text-align:center;margin-top:2.25rem">
+            <a href="https://github.com/meghnathvarande2-oss?tab=repositories" target="_blank" rel="noopener noreferrer" class="eyebrow" style="display:inline-flex;align-items:center;gap:0.5rem;text-decoration:none">
+              <span>See All Projects on GitHub</span> ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certifications" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <div class="section-heading-row">
+              <span class="eyebrow">Credentials</span>
+              <h2 class="section-heading section-heading-centered">Certifications &amp; <span class="text-gradient-shimmer">Achievements</span></h2>
+            </div>
+            <p class="section-subtitle">Verified technical certifications and continuous learning credentials across Python, Generative AI, and foundational AI systems.</p>
+          </div>
+          <div id="cert-stage-root"></div>
+        </div>
+      </section>
+
+      <!-- ADDITIONAL COURSES -->
+      <section id="courses" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <div class="section-heading-row">
+              <span class="eyebrow">Continuous Learning</span>
+              <h2 class="section-heading section-heading-centered">Additional Certifications &amp; <span class="text-gradient-shimmer">Courses</span></h2>
+            </div>
+            <p class="section-subtitle">Completed coursework and foundational workshops in Generative AI, prompt design, leadership, and communication skills.</p>
+          </div>
+          <div class="additional-certs-grid" id="additional-certs-grid"></div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section-reveal">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <div class="section-heading-row">
+              <span class="eyebrow">Let's Talk</span>
+              <h2 class="section-heading section-heading-centered">Get In <span class="text-gradient-shimmer">Touch</span></h2>
+            </div>
+            <p class="section-subtitle">Open to learning collaborations, AI/ML and Python software projects, and internship opportunities. Reach out directly via email, LinkedIn, or GitHub.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-cards-stack reveal-up">
+              <a href="https://www.linkedin.com/in/meghnath-varande" target="_blank" rel="noopener noreferrer" class="glass contact-card card-3d">
+                <div class="icon-badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></div>
+                <div><div style="font-weight:700;font-size:0.96rem">LinkedIn</div><div style="font-size:0.84rem;color:var(--color-text-muted)">meghnath-varande</div></div>
+              </a>
+              <a href="mailto:meghnathvarande2@gmail.com" class="glass contact-card card-3d">
+                <div class="icon-badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                <div><div style="font-weight:700;font-size:0.96rem">Email Me</div><div style="font-size:0.84rem;color:var(--color-text-muted)">meghnathvarande2@gmail.com</div></div>
+              </a>
+              <a href="tel:+919960147748" class="glass contact-card card-3d">
+                <div class="icon-badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div><div style="font-weight:700;font-size:0.96rem">Call Me</div><div style="font-size:0.84rem;color:var(--color-text-muted)">+91 9960147748</div></div>
+              </a>
+              <a href="https://github.com/meghnathvarande2-oss" target="_blank" rel="noopener noreferrer" class="glass contact-card card-3d">
+                <div class="icon-badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></div>
+                <div><div style="font-weight:700;font-size:0.96rem">GitHub</div><div style="font-size:0.84rem;color:var(--color-text-muted)">@meghnathvarande2-oss</div></div>
+              </a>
+              <a href="https://www.openstreetmap.org/?mlat=17.37&mlon=73.90#map=12/17.37/73.90" target="_blank" rel="noopener noreferrer" class="glass contact-card card-3d">
+                <div class="icon-badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div><div style="font-weight:700;font-size:0.96rem">Location</div><div style="font-size:0.84rem;color:var(--color-text-muted)">Patan, Maharashtra, India</div></div>
+              </a>
+            </div>
+
+            <div class="glass-strong contact-form-card reveal-up">
+              <h3 style="font-size:1.22rem">Send a Message</h3>
+              <p style="margin-top:0.35rem;font-size:0.84rem;color:var(--color-text-muted)">Submitting opens a pre-filled email draft to meghnathvarande2@gmail.com in Gmail (with mail app and copy options).</p>
+              <form id="contact-form" style="margin-top:1.35rem;display:flex;flex-direction:column;gap:1.05rem">
+                <div><label for="from_name" class="form-label">Your Name</label><input id="from_name" type="text" required class="form-input" placeholder="Enter your name"/></div>
+                <div><label for="from_email" class="form-label">Your Email</label><input id="from_email" type="email" required class="form-input" placeholder="you@example.com"/></div>
+                <div><label for="message" class="form-label">Message</label><textarea id="message" rows="4" required class="form-input" placeholder="Write your message..."></textarea></div>
+                <button type="submit" class="btn-primary" style="width:100%">Send via Gmail</button>
+              </form>
+              <div id="mailto-notice" hidden style="margin-top:1rem;padding:0.9rem 1rem;border-radius:var(--r-md);background:var(--color-pill-bg);border:1px solid var(--color-border);font-size:0.82rem;color:var(--color-text-mid)">
+                <div>Your email draft for <strong>meghnathvarande2@gmail.com</strong> is ready:</div>
+                <div style="margin-top:0.6rem;display:flex;flex-wrap:wrap;gap:0.9rem;align-items:center">
+                  <a id="open-gmail-link" href="#" target="_blank" rel="noopener noreferrer" class="text-action-btn">Open in Gmail ↗</a>
+                  <a id="open-mailto-link" href="mailto:meghnathvarande2@gmail.com" class="text-action-btn">Open Mail App</a>
+                  <button type="button" id="copy-email-btn" class="text-action-btn">Copy Email &amp; Message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-reveal">
+      <div class="footer-grid">
+        <div>
+          <div style="font-family:var(--font-mono);font-size:0.88rem;font-weight:700;letter-spacing:0.1em;color:var(--olive)">MV.DEV</div>
+          <div style="margin-top:0.35rem;font-size:1.08rem;font-weight:700">Meghnath Varande</div>
+          <div style="margin-top:0.35rem;font-size:0.86rem;color:var(--color-text-muted)">AI · ML · Python · Software Dev</div>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <div style="display:flex;flex-direction:column;gap:0.55rem">
+            <a href="#home" class="footer-link">Home</a>
+            <a href="#about" class="footer-link">About</a>
+            <a href="#skills" class="footer-link">Skills</a>
+            <a href="#projects" class="footer-link">Projects</a>
+            <a href="#certifications" class="footer-link">Credentials</a>
+            <a href="#contact" class="footer-link">Contact</a>
+            <a href="./public/Meghnath-Varande-Resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <div style="display:flex;flex-direction:column;gap:0.6rem">
+            <a href="mailto:meghnathvarande2@gmail.com" class="footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+            <a href="https://github.com/meghnathvarande2-oss" target="_blank" rel="noopener noreferrer" class="footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/meghnath-varande" target="_blank" rel="noopener noreferrer" class="footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="tel:+919960147748" class="footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Phone</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Meghnath Varande. All rights reserved.</div>
+    </footer>
+
+    <div id="modal-root" hidden></div>
+
+    <script>
+      // 1. One-by-one Hero Role Cycler
+      const HERO_ROLES = ['Aspiring AI/ML Developer', 'Python Developer', 'Software Development Enthusiast'];
+      let roleIdx = 0;
+      const roleSpan = document.getElementById('hero-role-text');
+      setInterval(() => {
+        roleIdx = (roleIdx + 1) % HERO_ROLES.length;
+        roleSpan.classList.remove('hero-role-extrude');
+        void roleSpan.offsetWidth;
+        roleSpan.textContent = HERO_ROLES[roleIdx];
+        roleSpan.classList.add('hero-role-extrude');
+      }, 2500);
+
+      // Brand SVG logos
+      function certLogo(key, size = 22) {
+        const map = {
+          kaggle: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><path fill="#20BEFF" d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.334"/></svg>`,
+          anthropic: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><path fill="currentColor" d="M13.827 3.52h3.603L24 20h-3.603l-6.57-16.48Zm-7.258 0h3.767L16.906 20h-3.674l-1.343-3.461H5.017L3.673 20H0L6.569 3.52Zm4.132 9.959L8.453 7.687 6.205 13.48h4.496Z"/></svg>`,
+          'google-simplilearn': `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>`,
+          microsoft: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><rect x="2" y="2" width="9.2" height="9.2" fill="#F25022"/><rect x="12.8" y="2" width="9.2" height="9.2" fill="#7FBA00"/><rect x="2" y="12.8" width="9.2" height="9.2" fill="#00A4EF"/><rect x="12.8" y="12.8" width="9.2" height="9.2" fill="#FFB900"/></svg>`,
+          openai: `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="8.2" stroke-dasharray="5 3"/><circle cx="12" cy="12" r="3.2"/></svg>`,
+          amd: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><path fill="currentColor" d="M18.324 9.137L24 14.812V2H11.188l5.675 5.676H7.676v9.188L2 22.54V9.727L7.676 4.05V2H0v20h20v-7.676h-1.676z" transform="scale(0.84) translate(2.2, 2.2)"/></svg>`,
+          ibm: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><text x="12" y="15.5" text-anchor="middle" fill="#0F62FE" font-size="9.5" font-family="JetBrains Mono, monospace" font-weight="800">IBM</text></svg>`,
+          coursera: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#0056D2" stroke-width="3.2" stroke-dasharray="44 13" stroke-dashoffset="-5"/></svg>`,
+          tcs: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><text x="12" y="15.5" text-anchor="middle" fill="currentColor" font-size="8.8" font-family="JetBrains Mono, monospace" font-weight="800">TCS</text></svg>`,
+          hp: `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#0096D6"/><text x="12" y="15" text-anchor="middle" fill="#ffffff" font-size="8.5" font-family="Sora, sans-serif" font-weight="800">hp</text></svg>`
+        };
+        return map[key] || '★';
+      }
+
+      const SKILL_CATEGORIES = [
+        { title: 'Programming Languages', items: [['Python', 'Intermediate'], ['C', 'Not separately confirmed'], ['C++', 'Intermediate'], ['Java', 'Intermediate'], ['SQL', 'Intermediate']] },
+        { title: 'Web Development', items: [['HTML', 'Intermediate'], ['CSS', 'Intermediate']] },
+        { title: 'AI, Machine Learning & Data Science', items: [['NumPy', 'Intermediate'], ['Pandas', 'Beginner'], ['Generative AI', 'Intermediate'], ['Machine Learning Concepts'], ['Prompt Engineering'], ['Data Processing & Analysis'], ['OpenAI API Integration']] },
+        { title: 'Tools & Platforms', items: [['Git'], ['GitHub', 'Intermediate'], ['Visual Studio Code'], ['Microsoft 365 Copilot']] },
+        { title: 'Computer Science Fundamentals', items: [['Data Structures & Algorithms'], ['Object-Oriented Programming'], ['Problem Solving'], ['Error Handling'], ['Input Validation']] },
+        { title: 'Professional Skills', items: [['Communication'], ['Teamwork'], ['Leadership'], ['Presentation']] }
+      ];
+
+      const PROJECTS = [
+        { id: 'megh-ai', title: 'Megh AI', category: 'AI Assistant', group: 'ai-data', desc: 'A Python-based AI assistant integrating an OpenAI API model with internet search functionality.', tech: ['Python', 'OpenAI API', 'Internet Search'], features: ['AI-powered conversational interface', 'OpenAI API integration', 'Internet search capability', 'Python-based implementation'], note: 'Scope note: This application does not have laptop file access, local file management, or autonomous computer control.' },
+        { id: 'smart-inventory', title: 'Smart Inventory Management System', category: 'Python Application', group: 'python', desc: 'Console inventory and asset management application built in Python with OOP architecture and JSON data persistence.', tech: ['Python', 'JSON', 'OOP'], features: ['Add products and update stock', 'Delete products and search inventory', 'Track product prices', 'Generate inventory reports'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'Smart_Inventory_System' },
+        { id: 'student-analyzer', title: 'Student Performance Analyzer', category: 'Data Analysis', group: 'ai-data', desc: 'Python and NumPy utility to process student marks, compute totals and averages, and assign grades automatically.', tech: ['Python', 'NumPy'], features: ['Accept student names and subject names', 'Store marks and calculate totals and averages', 'Identify minimum, maximum, and top-performing student', 'Automatic grade assignment via conditional logic'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'python-project' },
+        { id: 'expense-tracker', title: 'Personal Expense Tracker', category: 'Python Application', group: 'python', desc: 'CSV-backed Python CLI tracker to record daily expenses, filter entries, and summarize spending by category.', tech: ['Python', 'CSV'], features: ['Add and view expenses', 'Filter expenses by category and date', 'Generate category-wise spending summaries'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'expensestracker' },
+        { id: 'hangman-game', title: 'Hangman Game', category: 'Python Game', group: 'python', desc: 'Terminal word-guessing game featuring ASCII Hangman graphics, attempt limits, and replay support.', tech: ['Python', 'Random', 'Sets', 'Loops'], features: ['Random word selection & ASCII Hangman graphics', 'Six incorrect attempts limit', 'Letter tracking & duplicate guess prevention', 'Win/lose conditions and replay option'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'hangman.py' },
+        { id: 'calculator-converter', title: 'Interactive Calculator & Unit Converter', category: 'Python Application', group: 'python', desc: 'Python CLI tool combining standard arithmetic with currency, distance, and temperature conversions.', tech: ['Python', 'Input Validation'], features: ['Basic arithmetic operations', 'Currency conversion', 'Kilometres-to-miles conversion', 'Celsius-to-Fahrenheit conversion with input validation'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'calculator' },
+        { id: 'number-word-counter', title: 'Number Guessing Game & Word Counter', category: 'Python Application', group: 'python', desc: 'Menu-driven Python application pairing a guided number guessing game with regex-assisted text metrics.', tech: ['Python', 'Regular Expressions', 'Loops', 'Functions'], features: ['Random number generation with hints and attempt tracking', 'Input validation', 'Word, character, and sentence counting', 'Menu-driven interface'], repo: 'https://github.com/meghnathvarande2-oss/python-project', repoLabel: 'numbergessing' },
+        { id: 'atm-management', title: 'ATM Management System', category: 'C Programming', group: 'c', desc: 'Modular C program implementing core banking operations with balance safeguards.', tech: ['C', 'Modular Functions'], features: ['Deposit and withdraw workflows', 'Balance checking', 'Prevents transactions exceeding available balance', 'Modular programming using functions'], repo: 'https://github.com/meghnathvarande2-oss/C-Projects', repoLabel: 'C-Projects' },
+        { id: 'c-calculator', title: 'Calculator with Error Handling', category: 'C Programming', group: 'c', desc: 'Switch-case C calculator enforcing safe arithmetic validation for invalid operators and division by zero.', tech: ['C', 'Switch-Case', 'Error Handling'], features: ['Arithmetic operations', 'Switch-case implementation', 'Division-by-zero handling', 'Invalid operator handling'], repo: 'https://github.com/meghnathvarande2-oss/C-Projects', repoLabel: 'C-Projects' }
+      ];
+
+      const CERTS = [
+        { id: 'kaggle-python', title: 'Python', issuer: 'Kaggle', issuerKey: 'kaggle', date: 'Nov 2026', url: 'https://www.kaggle.com/learn/certification/meghnathvarande/python', status: 'View Credential' },
+        { id: 'anthropic-fluency', title: 'AI Fluency for Students', issuer: 'Anthropic', issuerKey: 'anthropic', date: 'Nov 2026', status: 'Credential Link Pending' },
+        { id: 'google-simplilearn-genai', title: 'Introduction to Generative AI Studio', issuer: 'Google & Simplilearn', issuerKey: 'google-simplilearn', url: 'https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIzODE0IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA4NDA3MDdfMTEwMDkyMzZfMTc5MTIwOTE2NDM1Mi5wbmcifQ%3D%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F6757%2FIntroduction-to-Generative-AI-Studio%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1654734451814240021&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVD0i28PJIzCqNMkuyrytKTUstKsrMS49PKsovL04tsvXJzMtOTfHMAwBoaqhbQQAAAA%3D%3D', status: 'View Credential' },
+        { id: 'microsoft-copilot', title: 'Transform Ideas into Action with Copilot Chat (Basic)', issuer: 'Microsoft', issuerKey: 'microsoft', url: 'https://learn.microsoft.com/en-in/users/meghnathvarande/achievements/h2f33298?ref=https%3A%2F%2Fwww.linkedin.com%2F', status: 'View Credential' },
+        { id: 'openai-foundations', title: 'AI Foundations', issuer: 'OpenAI Academy', issuerKey: 'openai', url: 'https://oaiacademy.credential.net/9f2b7c06-fcfd-4bd1-9cdc-d3a6240d22ec#acc.uF4iSTBJ', status: 'View Credential' },
+        { id: 'amd-ai', title: 'AI on AMD', issuer: 'AMD AI Academy', issuerKey: 'amd', date: 'Nov 2026', status: 'Credential Link Pending' }
+      ];
+
+      const EXTRA_CERTS = [
+        ['IBM SkillsBuild', 'ibm', 'Foundation in Generative AI'],
+        ['IBM SkillsBuild · Oct 2026', 'ibm', 'Using Prompting Techniques to Organize a Daily Work and Personal Routine'],
+        ['Microsoft', 'microsoft', 'Use AI for Everyday Tasks'],
+        ['Microsoft', 'microsoft', 'Write Effective Prompts'],
+        ['Coursera', 'coursera', 'Yuva AI for All'],
+        ['TCS iON', 'tcs', 'Communication Skills'],
+        ['TCS iON', 'tcs', 'Interview Skills'],
+        ['HP LIFE', 'hp', 'Effective Leadership'],
+        ['HP LIFE', 'hp', 'Effective Presentations']
+      ];
+
+      // 2. Skills Integrated Switching-Tabs Card (no separate text/pills above card)
+      const SHORT_TAB_LABELS = {
+        'Programming Languages': 'Languages',
+        'Web Development': 'Web Dev',
+        'AI, Machine Learning & Data Science': 'AI & ML',
+        'Tools & Platforms': 'Tools',
+        'Computer Science Fundamentals': 'CS Core',
+        'Professional Skills': 'Soft Skills'
+      };
+      let activeSkillIdx = 0;
+      const skillsCardEl = document.getElementById('skills-tabbed-card');
+
+      function renderSkillsTabbedCard() {
+        const cat = SKILL_CATEGORIES[activeSkillIdx];
+        skillsCardEl.innerHTML = `
+          <div class="card-tabs-strip" role="tablist" aria-label="Skill category tabs">
+            ${SKILL_CATEGORIES.map((c, idx) => `
+              <button type="button" role="tab" aria-selected="${activeSkillIdx === idx}" class="card-tab-btn ${activeSkillIdx === idx ? 'is-active' : ''}" data-skill-idx="${idx}">${SHORT_TAB_LABELS[c.title] || c.title}</button>
+            `).join('')}
+          </div>
+          <div class="skills-tabbed-body skill-tab-switch">
+            <div style="display:flex;align-items:center;gap:0.9rem">
+              <div class="icon-badge">&lt;/&gt;</div>
+              <h3 style="font-size:1.2rem">${cat.title}</h3>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.55rem">
+              ${cat.items.map(([name, prof]) => `
+                <div class="skill-item-row">
+                  <span style="font-weight:600">${name}</span>
+                  ${prof ? `<span class="proficiency-badge">${prof}</span>` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="skills-tabbed-footer">
+            <button type="button" id="skill-prev-btn" class="filter-tab" aria-label="Previous skill tab" style="padding:0.42rem 0.85rem">← Prev</button>
+            <span class="cert-stack-counter">${activeSkillIdx + 1} / ${SKILL_CATEGORIES.length}</span>
+            <button type="button" id="skill-next-btn" class="filter-tab" aria-label="Next skill tab" style="padding:0.42rem 0.85rem">Next →</button>
+          </div>
+        `;
+        skillsCardEl.querySelectorAll('[data-skill-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeSkillIdx = Number(btn.dataset.skillIdx);
+            renderSkillsTabbedCard();
+          });
+        });
+        document.getElementById('skill-prev-btn').addEventListener('click', () => {
+          activeSkillIdx = (activeSkillIdx - 1 + SKILL_CATEGORIES.length) % SKILL_CATEGORIES.length;
+          renderSkillsTabbedCard();
+        });
+        document.getElementById('skill-next-btn').addEventListener('click', () => {
+          activeSkillIdx = (activeSkillIdx + 1) % SKILL_CATEGORIES.length;
+          renderSkillsTabbedCard();
+        });
+      }
+      renderSkillsTabbedCard();
+
+      // 3. Projects Scroll Cards (No Folders)
+      let activeFilter = 'all';
+      let hasFilteredProjects = false;
+      const filtersEl = document.getElementById('project-filters');
+      const projectsGridEl = document.getElementById('projects-grid');
+
+      const projectScrollObs = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('is-visible'); });
+      }, { threshold: 0.12 });
+
+      document.getElementById('projects-scroll-left').addEventListener('click', () => {
+        projectsGridEl.scrollBy({ left: -Math.max(320, projectsGridEl.clientWidth * 0.72), behavior: 'smooth' });
+      });
+      document.getElementById('projects-scroll-right').addEventListener('click', () => {
+        projectsGridEl.scrollBy({ left: Math.max(320, projectsGridEl.clientWidth * 0.72), behavior: 'smooth' });
+      });
+
+      function renderFilters() {
+        const opts = [['all', `All (${PROJECTS.length})`], ['ai-data', 'AI & Data (2)'], ['python', 'Python Apps (5)'], ['c', 'C Programming (2)']];
+        filtersEl.innerHTML = opts.map(([id, label]) => `
+          <button type="button" role="tab" aria-selected="${activeFilter === id}" class="filter-tab ${activeFilter === id ? 'is-active' : ''}" data-filter="${id}">${label}</button>
+        `).join('');
+        filtersEl.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeFilter = btn.dataset.filter;
+            hasFilteredProjects = true;
+            projectsGridEl.scrollTo({ left: 0, behavior: 'smooth' });
+            renderFilters();
+            renderProjects();
+          });
+        });
+      }
+
+      function renderProjects() {
+        const list = activeFilter === 'all' ? PROJECTS : PROJECTS.filter(p => p.group === activeFilter);
+        const animClass = hasFilteredProjects ? 'card-switch-enter' : 'scroll-card-reveal';
+        projectsGridEl.innerHTML = list.map((p, idx) => `
+          <article class="glass card-3d project-template-card ${animClass}" style="--stagger:${idx};--row-stagger:${Math.min(idx, 2)}">
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem">
+                <div class="icon-badge">{ }</div>
+                ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="Open ${p.title} on GitHub" style="color:var(--color-text-muted);text-decoration:none">↗</a>` : `<span class="proficiency-badge">${p.category}</span>`}
+              </div>
+              <h3 style="margin-top:1.1rem;font-size:1.12rem">${p.title}</h3>
+              <p style="margin-top:0.5rem;font-size:0.86rem;color:var(--color-text-mid)">${p.desc}</p>
+            </div>
+            <div>
+              <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.9rem">
+                ${p.tech.map(t => `<span class="pill-tag" style="font-size:0.72rem;padding:0.26rem 0.65rem">${t}</span>`).join('')}
+              </div>
+              <div class="project-card-actions">
+                <button type="button" class="text-action-btn" data-project-id="${p.id}">View Features</button>
+                ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener noreferrer" class="text-action-btn">View Source ↗</a>` : ''}
+              </div>
+            </div>
+          </article>
+        `).join('');
+        projectsGridEl.querySelectorAll('[data-project-id]').forEach(btn => {
+          btn.addEventListener('click', () => openProjectModal(btn.dataset.projectId));
+        });
+        if (!hasFilteredProjects) {
+          projectsGridEl.querySelectorAll('.scroll-card-reveal').forEach(el => projectScrollObs.observe(el));
+        }
+      }
+      renderFilters();
+      renderProjects();
+
+      // 4. Certifications 3D Card Stack Showcase + Grid Toggle (without issuer pill bar above)
+      let activeCertIndex = 0;
+      let certViewMode = 'stack';
+      const certStageRootEl = document.getElementById('cert-stage-root');
+
+      function updateCertStackOffsets() {
+        const total = CERTS.length;
+        certStageRootEl.querySelectorAll('.cert-stack-card').forEach((cardEl, index) => {
+          const offset = (index - activeCertIndex + total) % total;
+          cardEl.setAttribute('data-offset', String(offset));
+          cardEl.setAttribute('aria-hidden', offset !== 0 ? 'true' : 'false');
+        });
+        const counterEl = document.getElementById('cert-stack-counter');
+        if (counterEl) counterEl.textContent = `${activeCertIndex + 1} / ${total}`;
+      }
+
+      function renderCertStage() {
+        const total = CERTS.length;
+        const controlsHtml = `
+          <div class="cert-stack-controls reveal-up is-visible">
+            ${certViewMode === 'stack' ? `
+              <button type="button" id="cert-prev-btn" class="filter-tab" aria-label="Previous certification card">← Prev</button>
+              <span class="cert-stack-counter" id="cert-stack-counter">${activeCertIndex + 1} / ${total}</span>
+              <button type="button" id="cert-next-btn" class="filter-tab" aria-label="Next certification card">Next →</button>
+            ` : ''}
+            <button type="button" id="toggle-cert-view" class="filter-tab ${certViewMode === 'grid' ? 'is-active' : ''}">${certViewMode === 'stack' ? 'View All Grid' : 'Stack Showcase'}</button>
+          </div>`;
+
+        if (certViewMode === 'stack') {
+          certStageRootEl.innerHTML = controlsHtml + `
+            <div class="cert-stack-stage" role="region" aria-label="Certification card stack showcase">
+              ${CERTS.map((c, idx) => {
+                const offset = (idx - activeCertIndex + total) % total;
+                return `
+                  <article class="cert-stack-card" data-offset="${offset}" data-stack-idx="${idx}" aria-hidden="${offset !== 0 ? 'true' : 'false'}">
+                    <div>
+                      <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem">
+                        <div class="cert-logo-badge">${certLogo(c.issuerKey, 24)}</div>
+                        <span class="eyebrow" style="font-size:0.68rem;letter-spacing:0.14em">${c.issuer}</span>
+                      </div>
+                      <h3 style="margin-top:1.3rem;font-size:1.3rem;line-height:1.3">${c.title}</h3>
+                      ${c.date ? `<p style="margin-top:0.45rem;font-size:0.84rem;color:var(--color-text-muted)">Issued ${c.date}</p>` : ''}
+                    </div>
+                    <div style="padding-top:1rem;border-top:1px solid var(--glass-border);display:flex;align-items:center;justify-content:space-between;gap:0.75rem">
+                      ${c.url ? `<a href="${c.url}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.65rem 1.2rem;font-size:0.82rem">${c.status} ↗</a>` : `<span class="pill-tag" style="font-size:0.76rem;padding:0.35rem 0.85rem">${c.status}</span>`}
+                      <button type="button" class="text-action-btn stack-next-inline">Next Card →</button>
+                    </div>
+                  </article>`;
+              }).join('')}
+            </div>`;
+
+          document.getElementById('cert-prev-btn').addEventListener('click', () => {
+            activeCertIndex = (activeCertIndex - 1 + total) % total;
+            updateCertStackOffsets();
+          });
+          document.getElementById('cert-next-btn').addEventListener('click', () => {
+            activeCertIndex = (activeCertIndex + 1) % total;
+            updateCertStackOffsets();
+          });
+          certStageRootEl.querySelectorAll('.cert-stack-card').forEach(card => {
+            card.addEventListener('click', e => {
+              if (e.target.closest('a')) return;
+              if (e.target.closest('.stack-next-inline')) {
+                activeCertIndex = (activeCertIndex + 1) % total;
+                updateCertStackOffsets();
+                return;
+              }
+              const idx = Number(card.dataset.stackIdx);
+              if (idx !== activeCertIndex) {
+                activeCertIndex = idx;
+                updateCertStackOffsets();
+              }
+            });
+          });
+        } else {
+          certStageRootEl.innerHTML = controlsHtml + `
+            <div class="certs-grid">
+              ${CERTS.map((c, idx) => `
+                <article class="glass card-3d cert-card card-switch-enter" style="--stagger:${idx}">
+                  <div>
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem">
+                      <div class="cert-logo-badge">${certLogo(c.issuerKey, 22)}</div>
+                      <span class="eyebrow" style="font-size:0.66rem;letter-spacing:0.14em">${c.issuer}</span>
+                    </div>
+                    <h3 style="margin-top:1rem;font-size:1.05rem;line-height:1.35">${c.title}</h3>
+                    ${c.date ? `<p style="margin-top:0.35rem;font-size:0.78rem;color:var(--color-text-muted)">${c.date}</p>` : ''}
+                  </div>
+                  <div style="padding-top:0.85rem;border-top:1px solid var(--glass-border)">
+                    ${c.url ? `<a href="${c.url}" target="_blank" rel="noopener noreferrer" class="text-action-btn">${c.status} ↗</a>` : `<span class="pill-tag" style="font-size:0.72rem;padding:0.28rem 0.7rem">${c.status}</span>`}
+                  </div>
+                </article>
+              `).join('')}
+            </div>`;
+        }
+
+        document.getElementById('toggle-cert-view').addEventListener('click', () => {
+          certViewMode = certViewMode === 'stack' ? 'grid' : 'stack';
+          renderCertStage();
+        });
+      }
+      renderCertStage();
+
+      document.getElementById('additional-certs-grid').innerHTML = EXTRA_CERTS.map(([issuer, logoKey, title], idx) => `
+        <article class="glass card-3d additional-cert-card reveal-up" style="--stagger:${idx % 3}">
+          <div class="cert-logo-badge" style="width:40px;height:40px">${certLogo(logoKey, 20)}</div>
+          <div style="display:flex;flex-direction:column;gap:0.22rem">
+            <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:600;color:var(--olive)">${issuer}</span>
+            <h3 style="font-size:0.9rem;font-weight:600;line-height:1.38">${title}</h3>
+          </div>
+        </article>
+      `).join('');
+
+      // Theme Toggle
+      let currentTheme = 'light';
+      const themeBtn = document.getElementById('theme-toggle');
+      const moonSvg = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+      const sunSvg = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+      function syncThemeBtn() {
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        themeBtn.innerHTML = currentTheme === 'light' ? moonSvg : sunSvg;
+        themeBtn.setAttribute('aria-pressed', currentTheme === 'dark' ? 'true' : 'false');
+        themeBtn.setAttribute('aria-label', currentTheme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+      }
+      syncThemeBtn();
+      themeBtn.addEventListener('click', () => {
+        currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+        syncThemeBtn();
+      });
+
+      // Mobile Drawer
+      const drawerRoot = document.getElementById('mobile-drawer-root');
+      const mobileLinksEl = document.getElementById('mobile-drawer-links');
+      const navItems = [['home', 'Home'], ['about', 'About'], ['skills', 'Skills'], ['projects', 'Projects'], ['certifications', 'Credentials'], ['contact', 'Contact']];
+      mobileLinksEl.innerHTML =
+        navItems.map(([id, label]) => `<a href="#${id}" class="mobile-drawer-link" data-mobile-nav="${id}">${label}</a>`).join('') +
+        '<a href="./public/Meghnath-Varande-Resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-drawer-link">Resume</a>';
+
+      function closeMobile() {
+        drawerRoot.hidden = true;
+        document.getElementById('mobile-menu-open').setAttribute('aria-expanded', 'false');
+      }
+      document.getElementById('mobile-menu-open').addEventListener('click', () => {
+        drawerRoot.hidden = false;
+        document.getElementById('mobile-menu-open').setAttribute('aria-expanded', 'true');
+      });
+      document.getElementById('mobile-menu-close').addEventListener('click', closeMobile);
+      document.getElementById('mobile-backdrop').addEventListener('click', closeMobile);
+      mobileLinksEl.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+
+      // Project Modal
+      const modalRoot = document.getElementById('modal-root');
+      function closeModal() { modalRoot.hidden = true; modalRoot.innerHTML = ''; }
+      function openProjectModal(id) {
+        const p = PROJECTS.find(x => x.id === id);
+        if (!p) return;
+        modalRoot.hidden = false;
+        modalRoot.innerHTML = `
+          <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true">
+            <div class="modal-box" id="modal-box">
+              <div style="display:flex;justify-content:space-between;align-items:start;gap:1rem">
+                <div><span class="eyebrow">${p.category}</span><h3 style="margin-top:0.35rem;font-size:1.45rem">${p.title}</h3></div>
+                <button type="button" id="close-modal-btn" class="icon-square-btn" aria-label="Close modal">×</button>
+              </div>
+              <p style="margin-top:0.9rem;font-size:0.94rem;color:var(--color-text-mid)">${p.desc}</p>
+              <h4 style="margin-top:1.35rem;font-size:0.9rem">Key Features</h4>
+              <ul style="margin-top:0.55rem;padding-left:1.2rem;display:flex;flex-direction:column;gap:0.35rem;font-size:0.88rem;color:var(--color-text-mid)">
+                ${p.features.map(f => `<li>${f}</li>`).join('')}
+              </ul>
+              ${p.note ? `<div style="margin-top:1.1rem;padding:0.85rem 1rem;border-radius:var(--r-md);background:var(--color-pill-bg);border:1px solid var(--color-border);font-size:0.84rem">${p.note}</div>` : ''}
+              ${p.repo ? `<div style="margin-top:1.5rem"><a href="${p.repo}" target="_blank" rel="noopener noreferrer" class="btn-primary">Open Repository (${p.repoLabel})</a></div>` : ''}
+            </div>
+          </div>`;
+        document.getElementById('modal-overlay').addEventListener('click', e => { if (e.target.id === 'modal-overlay') closeModal(); });
+        document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+      }
+
+      // 5. Working Email Composer (Gmail Web + Mailto + Copy Draft)
+      let lastFormattedDraft = '';
+      document.getElementById('contact-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('from_name').value.trim();
+        const email = document.getElementById('from_email').value.trim();
+        const msg = document.getElementById('message').value.trim();
+        const subjectText = 'Portfolio Inquiry from ' + name;
+        const bodyText = 'Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg;
+        const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('meghnathvarande2@gmail.com')}&su=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
+        const mailtoHref = `mailto:meghnathvarande2@gmail.com?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
+        lastFormattedDraft = 'To: meghnathvarande2@gmail.com\nSubject: ' + subjectText + '\n\n' + bodyText;
+
+        document.getElementById('open-gmail-link').setAttribute('href', gmailHref);
+        document.getElementById('open-mailto-link').setAttribute('href', mailtoHref);
+        document.getElementById('mailto-notice').hidden = false;
+        window.open(gmailHref, '_blank', 'noopener,noreferrer');
+      });
+
+      document.getElementById('copy-email-btn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(lastFormattedDraft || 'meghnathvarande2@gmail.com');
+          document.getElementById('copy-email-btn').textContent = 'Copied!';
+          setTimeout(() => { document.getElementById('copy-email-btn').textContent = 'Copy Email & Message'; }, 2200);
+        } catch {}
+      });
+
+      // Scroll reveal & active nav
+      const revealObs = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('is-visible'); });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal-up, .section-reveal').forEach(el => revealObs.observe(el));
+
+      const sectionObs = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('is-active', a.dataset.nav === en.target.id));
+          }
+        });
+      }, { rootMargin: '-35% 0px -50% 0px' });
+      ['home', 'about', 'skills', 'projects', 'certifications', 'contact'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) sectionObs.observe(el);
+      });
+
+      // Particles
+      const canvas = document.getElementById('particle-canvas');
+      const ctx = canvas.getContext('2d');
+      const particles = [];
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = window.innerWidth * dpr;
+        canvas.height = window.innerHeight * dpr;
+        canvas.style.width = window.innerWidth + 'px';
+        canvas.style.height = window.innerHeight + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+      for (let i = 0; i < 72; i++) {
+        particles.push({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          size: Math.random() < 0.14 ? 4 + Math.random() * 3 : 1.5 + Math.random() * 2,
+          vx: (Math.random() - 0.5) * 0.22,
+          vy: -0.1 - Math.random() * 0.28,
+          alpha: 0.18 + Math.random() * 0.52
+        });
+      }
+      function tick() {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y < -10) { p.y = window.innerHeight + 10; p.x = Math.random() * window.innerWidth; }
+          if (p.x < -10) p.x = window.innerWidth + 10;
+          if (p.x > window.innerWidth + 10) p.x = -10;
+          ctx.fillStyle = currentTheme === 'dark' ? `rgba(214,202,184,${p.alpha * 0.48})` : `rgba(255,255,255,${p.alpha * 0.85})`;
+          ctx.fillRect(p.x, p.y, p.size, p.size);
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    </script>
+  </body>
+</html>
