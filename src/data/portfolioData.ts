@@ -120,7 +120,7 @@ export const HERO_HIGHLIGHTS: string[] = [
 ];
 
 export const HERO_STATS = [
-  { value: '5', label: 'Resume Projects' },
+  { value: '8', label: 'Portfolio Projects' },
   { value: '93%', label: 'SSC Score' },
   { value: 'Deloitte', label: 'Job Simulation' },
   { value: 'AI / ML', label: 'Diploma' },
@@ -175,6 +175,9 @@ export const PROJECTS: ProjectItem[] = [
   { id: 'student-management', title: 'Student Management System', category: 'Java Application', filterGroup: 'python', description: 'A menu-driven Java application for managing student records with object-oriented design and file handling.', technologies: ['Java', 'OOP', 'File Handling'], features: ['Add, update, search, and delete student records', 'Organize code with classes, objects, and methods', 'Persist student information using files'], iconKey: 'calculator' },
   { id: 'sales-analysis', title: 'Sales and Customer Analysis', category: 'Data Analysis', filterGroup: 'ai-data', description: 'A relational database analysis of customer, product, and transaction data using MySQL queries.', technologies: ['SQL', 'MySQL'], features: ['Use JOINs and aggregate functions', 'Explore trends with GROUP BY and HAVING', 'Use subqueries and CASE statements to examine customer segments'], iconKey: 'barChart' },
   { id: 'student-analyzer', title: 'Student Performance Analyzer', category: 'Data Analysis', filterGroup: 'ai-data', description: 'A Python project that processes student performance data with NumPy and summarizes numerical results.', technologies: ['Python', 'NumPy'], features: ['Process student performance data', 'Summarize numerical results for review'], iconKey: 'divide' },
+  { id: 'expense-tracker', title: 'Personal Expense Tracker', category: 'Python · Data Handling', filterGroup: 'python', description: 'A console-based tracker that saves dated expense records to CSV, validates entries, filters spending by date or category, and calculates category totals.', technologies: ['Python', 'CSV', 'Input Validation'], features: ['Record dated expenses by category', 'Persist records in a CSV file', 'Filter records and summarize totals by category'], repoUrl: 'https://github.com/meghnathvarande2-oss/python-project/blob/main/expensestracker', repoLabel: 'expensestracker', iconKey: 'wallet' },
+  { id: 'atm-management', title: 'ATM Management System', category: 'C Application', filterGroup: 'c', description: 'A menu-driven C program that lets a user deposit, withdraw, and check an account balance using structs and switch-based control flow.', technologies: ['C', 'Structs', 'Switch Statements'], features: ['Initialize and display a basic bank account', 'Process deposits and withdrawals', 'Check available balance and handle insufficient funds'], repoUrl: 'https://github.com/meghnathvarande2-oss/C-Projects', repoLabel: 'C-Projects', iconKey: 'landmark' },
+  { id: 'mauli-furniture-site', title: 'Mauli Furniture Patan — Website Concept', category: 'Web Development', filterGroup: 'python', description: 'A responsive showroom website concept with furniture categories, a gallery, mobile navigation, and enquiry-focused page sections.', technologies: ['HTML', 'Tailwind CSS', 'JavaScript'], features: ['Build a showroom-style landing page', 'Organize furniture categories and gallery content', 'Use responsive navigation and enquiry UI'], repoUrl: 'https://github.com/meghnathvarande2-oss/mauli-furniture-patan', repoLabel: 'mauli-furniture-patan', iconKey: 'package' },
 ];
 
 export const PRIMARY_CERTIFICATIONS: CertificationItem[] = [
