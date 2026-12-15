@@ -73,9 +73,9 @@ export interface CertificationItem {
 }
 
 export const HERO_ROLES: string[] = [
-  'Aspiring AI/ML Developer',
+  'AI & ML Diploma Student',
   'Python Developer',
-  'Software Development Enthusiast',
+  'Aspiring Research Intern',
 ];
 
 export interface LanguageItem {
@@ -88,10 +88,10 @@ export const PERSONAL_INFO: PersonalInfo = {
   firstName: 'Meghnath',
   lastName: 'Varande',
   brandCode: 'MV.DEV',
-  headline: 'Aspiring Artificial Intelligence and Machine Learning Developer',
-  shortHeroRole: 'Aspiring AI/ML Developer | Python Developer | Software Development Enthusiast',
+  headline: 'AI & ML Diploma Student · Aspiring Research Software Engineer',
+  shortHeroRole: 'AI & ML Diploma Student | Python Developer | Internship Candidate',
   tagline:
-    'Building practical projects, exploring Artificial Intelligence, and developing software solutions through continuous learning.',
+    'Curious about how AI systems work and driven to build useful software. I learn by prototyping with Python, analyzing data, and exploring LLM concepts. I am seeking an AI/ML or software engineering internship where I can contribute, learn, and grow.',
   location: 'Patan, Maharashtra, India',
   locationShort: 'PATAN, IN',
   coordinates: '17.37° N, 73.90° E',

@@ -15,7 +15,7 @@ interface ParticleCanvasProps {
 
 /**
  * Full-viewport ambient particle layer matching the reference portfolio's
- * subtle drifting square particles in light and dark modes.
+ * subtle connected nodes that suggest neural networks in light and dark modes.
  */
 export function ParticleCanvas({ theme }: ParticleCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -28,7 +28,7 @@ export function ParticleCanvas({ theme }: ParticleCanvasProps) {
 
     let animationFrameId = 0;
     const particles: Particle[] = [];
-    const particleCount = 72;
+    const particleCount = 54;
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -64,19 +64,40 @@ export function ParticleCanvas({ theme }: ParticleCanvasProps) {
         }
         if (p.x < -10) p.x = window.innerWidth + 10;
         if (p.x > window.innerWidth + 10) p.x = -10;
-
-        ctx.fillStyle =
-          theme === 'dark'
-            ? `rgba(214, 202, 184, ${p.alpha * 0.48})`
-            : `rgba(255, 255, 255, ${p.alpha * 0.85})`;
-        ctx.fillRect(p.x, p.y, p.size, p.size);
       }
 
-      animationFrameId = window.requestAnimationFrame(render);
+      const lineColor = theme === 'dark' ? '66, 216, 209' : '50, 99, 166';
+      const maxDistance = 145;
+      ctx.lineWidth = 0.7;
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+          if (distance < maxDistance) {
+            ctx.strokeStyle = `rgba(${lineColor}, ${(1 - distance / maxDistance) * 0.15})`;
+            ctx.beginPath();
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      for (const p of particles) {
+        ctx.fillStyle = `rgba(${lineColor}, ${theme === 'dark' ? 0.58 : 0.42})`;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size * 0.72, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        animationFrameId = window.requestAnimationFrame(render);
+      }
     };
 
     window.addEventListener('resize', resize);
-    animationFrameId = window.requestAnimationFrame(render);
+    render();
 
     return () => {
       window.removeEventListener('resize', resize);

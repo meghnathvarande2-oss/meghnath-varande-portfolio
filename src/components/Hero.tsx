@@ -21,7 +21,7 @@ export function Hero() {
       <div className="container">
         <div className="hero-grid">
           <div className="hero-copy reveal-up is-visible">
-            <span className="eyebrow">Aspiring AI &amp; ML Developer</span>
+            <span className="eyebrow">AI &amp; ML diploma student · internship candidate</span>
 
             <h1 className="hero-title">
               <span className="text-gradient-olive" style={{ display: 'block' }}>
@@ -52,13 +52,11 @@ export function Hero() {
                 <ArrowRight size={17} />
               </a>
               <a
-                href={PERSONAL_INFO.github}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 className="btn-outline"
               >
-                <Github size={17} />
-                <span>View My GitHub</span>
+                <Mail size={17} />
+                <span>Internship Opportunities</span>
               </a>
             </div>
 
@@ -75,6 +73,15 @@ export function Hero() {
               <a href="#contact" className="hero-social-pill">
                 <Mail size={14} />
                 <span>Contact Me</span>
+              </a>
+              <a
+                href={PERSONAL_INFO.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-social-pill"
+              >
+                <Github size={14} />
+                <span>GitHub</span>
               </a>
               <a
                 href={PERSONAL_INFO.linkedin}
