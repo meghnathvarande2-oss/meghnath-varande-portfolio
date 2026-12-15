@@ -147,6 +147,7 @@ export const INTERNSHIP_SELECTION = {
   title: 'Data Analytics Job Simulation',
   organization: 'Deloitte Australia · Forage',
   status: 'Completed · December 2026',
+  repoUrl: '',
   summary:
     'Completed business-focused data analysis and forensic technology tasks using Excel and Tableau. Classified and analyzed data, identified patterns, and created a Tableau dashboard to communicate findings.',
 };
