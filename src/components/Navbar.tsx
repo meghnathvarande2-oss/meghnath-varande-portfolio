@@ -56,6 +56,7 @@ export function Navbar({
     <>
       <nav className="navbar" aria-label="Main navigation">
         <div className="navbar-inner">
+          <a href="#home" className="brand-lockup" aria-label="Meghnath Varande, home"><span className="brand-mark"><AiMark size={34} /></span><span className="brand-copy"><strong>MEGHNATH</strong><small>AI / ML STUDENT</small></span></a>
           <div className="navbar-pill" role="menubar">
             {NAV_ITEMS.map((item) => (
               <a
