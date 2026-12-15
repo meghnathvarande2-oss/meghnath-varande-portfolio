@@ -194,25 +194,3 @@ export const ADDITIONAL_CERTIFICATIONS: {
   { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Copilot 360 Basics' },
   { issuer: 'Coursera', issuerKey: 'coursera', title: 'Yuva AI for All' },
 ];
-
-export const ADDITIONAL_CERTIFICATIONS: {
-  issuer: string;
-  issuerKey: 'ibm' | 'microsoft' | 'coursera' | 'tcs' | 'hp';
-  title: string;
-  issuedDate?: string;
-}[] = [
-  { issuer: 'IBM SkillsBuild', issuerKey: 'ibm', title: 'Foundation in Generative AI' },
-  {
-    issuer: 'IBM SkillsBuild',
-    issuerKey: 'ibm',
-    title: 'Using Prompting Techniques to Organize a Daily Work and Personal Routine',
-    issuedDate: 'Oct 2026',
-  },
-  { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Use AI for Everyday Tasks' },
-  { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Write Effective Prompts' },
-  { issuer: 'Coursera', issuerKey: 'coursera', title: 'Yuva AI for All' },
-  { issuer: 'TCS iON', issuerKey: 'tcs', title: 'Communication Skills' },
-  { issuer: 'TCS iON', issuerKey: 'tcs', title: 'Interview Skills' },
-  { issuer: 'HP LIFE', issuerKey: 'hp', title: 'Effective Leadership' },
-  { issuer: 'HP LIFE', issuerKey: 'hp', title: 'Effective Presentations' },
-];
