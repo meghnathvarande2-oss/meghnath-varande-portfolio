@@ -10,10 +10,10 @@ import {
 
 const FOCUS_PILLS = [
   'Python & AI/ML',
-  'Generative AI & OpenAI API',
+  'Generative AI & LLM fundamentals',
   'NumPy & Pandas',
   'C / C++ / Java / SQL',
-  'HTML & CSS',
+  'SQL, JSON & data analysis',
 ];
 
 /**
@@ -125,7 +125,7 @@ export function About() {
             </div>
           </article>
 
-          {/* 3. Internship Selection Tile */}
+          {/* 3. Applied Learning Tile */}
           <article
             className="bento-tile glass card-3d tile-internship reveal-up"
             style={{ '--stagger': 2 } as CSSProperties}

@@ -107,21 +107,21 @@ export const PERSONAL_INFO: PersonalInfo = {
 };
 
 export const ABOUT_PARAGRAPHS: string[] = [
-  'I am an aspiring AI/ML Developer currently pursuing a Diploma in Artificial Intelligence and Machine Learning. I have a strong interest in Python programming, Machine Learning, Generative AI, Data Science, and Software Development.',
-  'I have practical experience working with Python, NumPy, Pandas, C, C++, Java, SQL, HTML, and CSS. I have also explored OpenAI API integration and developed multiple programming projects to strengthen my problem-solving and software development skills.',
-  'I continuously improve my technical knowledge through online courses, certifications, hands-on projects, and practical experimentation. My long-term career goals are to become an AI Engineer and Software Developer, contribute to meaningful technology projects, and build useful AI-powered applications.',
+  'I am a second-year Diploma student in Artificial Intelligence and Machine Learning at Adarsh Institute of Technology & Research Centre in Vita. I have hands-on project experience with Python and Java application development, SQL databases, data analysis, and API integration.',
+  'My work applies object-oriented programming, modular application logic, file handling, JSON data management, and debugging. I am familiar with foundational AI, generative AI, and LLM concepts, and I am developing my understanding of Transformer architectures and machine learning systems.',
+  'I am interested in AI research and software engineering opportunities where I can contribute strong Python fundamentals, analytical problem-solving, and a disciplined learning mindset.',
 ];
 
 export const HERO_HIGHLIGHTS: string[] = [
-  'Diploma in AI & ML at AITRC, Vita (Aug 2025 – Apr 2028)',
-  'Officially selected — Python Developer Intern, Datheon',
-  'Hands-on with Python, NumPy, Pandas, OpenAI API, C, C++, Java & SQL',
+  'Second-year AI & ML diploma student at AITRC, Vita',
+  'Deloitte Australia Data Analytics Job Simulation through Forage',
+  'Building projects with Python, Java, SQL, and API integration',
 ];
 
 export const HERO_STATS = [
-  { value: '9', label: 'Projects' },
+  { value: '5', label: 'Resume Projects' },
   { value: '93%', label: 'SSC Score' },
-  { value: 'Datheon', label: 'Selected' },
+  { value: 'Deloitte', label: 'Job Simulation' },
   { value: 'AI / ML', label: 'Diploma' },
 ];
 
@@ -132,7 +132,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
     locationOrBoard: 'Vita, Maharashtra, India',
     period: 'Aug 2025 – Apr 2028 (Expected)',
     statusOrScore: 'Pursuing',
-    details: 'Second Year · Third Semester',
+    details: 'Second Year · Third Semester · MSBTE, Maharashtra · First-year aggregate: 76.77%',
   },
   {
     title: 'Secondary School Certificate (SSC)',
@@ -144,12 +144,11 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 ];
 
 export const INTERNSHIP_SELECTION = {
-  title: 'Selected — Python Developer Intern, Datheon',
-  organization: 'Datheon',
-  status: 'Officially Selected',
+  title: 'Data Analytics Job Simulation',
+  organization: 'Deloitte Australia · Forage',
+  status: 'Completed · December 2026',
   summary:
-    'Received official selection confirmation for a Python Developer internship at Datheon. Actively building Python fundamentals, OOP architecture, and data handling skills.',
-  repoUrl: 'https://github.com/meghnathvarande2-oss/datheonproject',
+    'Completed business-focused data analysis and forensic technology tasks using Excel and Tableau. Classified and analyzed data, identified patterns, and created a Tableau dashboard to communicate findings.',
 };
 
 export const LANGUAGES: LanguageItem[] = [
@@ -160,287 +159,40 @@ export const LANGUAGES: LanguageItem[] = [
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
-  {
-    title: 'Programming Languages',
-    iconKey: 'code',
-    skills: [
-      { name: 'Python', proficiency: 'Intermediate' },
-      { name: 'C', proficiency: 'Not separately confirmed' },
-      { name: 'C++', proficiency: 'Intermediate' },
-      { name: 'Java', proficiency: 'Intermediate' },
-      { name: 'SQL', proficiency: 'Intermediate' },
-    ],
-  },
-  {
-    title: 'Web Development',
-    iconKey: 'globe',
-    skills: [
-      { name: 'HTML', proficiency: 'Intermediate' },
-      { name: 'CSS', proficiency: 'Intermediate' },
-    ],
-  },
-  {
-    title: 'AI, Machine Learning & Data Science',
-    iconKey: 'brain',
-    skills: [
-      { name: 'NumPy', proficiency: 'Intermediate' },
-      { name: 'Pandas', proficiency: 'Beginner' },
-      { name: 'Generative AI', proficiency: 'Intermediate' },
-      { name: 'Machine Learning Concepts' },
-      { name: 'Prompt Engineering' },
-      { name: 'Data Processing & Analysis' },
-      { name: 'OpenAI API Integration' },
-    ],
-  },
-  {
-    title: 'Tools & Platforms',
-    iconKey: 'wrench',
-    skills: [
-      { name: 'Git' },
-      { name: 'GitHub', proficiency: 'Intermediate' },
-      { name: 'Visual Studio Code' },
-      { name: 'Microsoft 365 Copilot' },
-    ],
-  },
-  {
-    title: 'Computer Science Fundamentals',
-    iconKey: 'cpu',
-    skills: [
-      { name: 'Data Structures & Algorithms' },
-      { name: 'Object-Oriented Programming' },
-      { name: 'Problem Solving' },
-      { name: 'Error Handling' },
-      { name: 'Input Validation' },
-    ],
-  },
-  {
-    title: 'Professional Skills',
-    iconKey: 'users',
-    skills: [
-      { name: 'Communication' },
-      { name: 'Teamwork' },
-      { name: 'Leadership' },
-      { name: 'Presentation' },
-    ],
-  },
+  { title: 'Programming Languages', iconKey: 'code', skills: [{ name: 'Python' }, { name: 'Java' }, { name: 'C' }, { name: 'C++' }] },
+  { title: 'Software Engineering', iconKey: 'cpu', skills: [{ name: 'Object-oriented programming' }, { name: 'Modular design' }, { name: 'Application logic' }, { name: 'File handling' }, { name: 'Debugging' }, { name: 'Reusable components' }] },
+  { title: 'Data & Databases', iconKey: 'wrench', skills: [{ name: 'SQL' }, { name: 'MySQL' }, { name: 'Relational database concepts' }, { name: 'JSON' }, { name: 'NumPy' }, { name: 'Pandas' }] },
+  { title: 'AI Foundations', iconKey: 'brain', skills: [{ name: 'Generative AI fundamentals' }, { name: 'LLM fundamentals' }, { name: 'Prompt design' }, { name: 'Foundational Transformer concepts' }, { name: 'Machine learning (currently developing)' }, { name: 'Deep learning (currently developing)' }, { name: 'PyTorch (currently developing)' }, { name: 'Model training and evaluation (currently developing)' }, { name: 'Multimodal AI concepts (currently developing)' }] },
+  { title: 'APIs & Tools', iconKey: 'globe', skills: [{ name: 'REST/API integration fundamentals' }, { name: 'OpenRouter API' }, { name: 'Git' }, { name: 'GitHub' }, { name: 'VS Code' }, { name: 'Microsoft Excel' }, { name: 'Tableau' }] },
+  { title: 'Professional Strengths', iconKey: 'users', skills: [{ name: 'Analytical thinking' }, { name: 'Problem-solving' }, { name: 'Communication' }, { name: 'Teamwork' }, { name: 'Adaptability' }, { name: 'Initiative' }, { name: 'Documentation' }, { name: 'Continuous learning' }] },
 ];
 
 export const PROJECTS: ProjectItem[] = [
-  {
-    id: 'megh-ai',
-    title: 'Megh AI',
-    category: 'AI Assistant',
-    filterGroup: 'ai-data',
-    description:
-      'A Python-based AI assistant integrating an OpenAI API model with internet search functionality.',
-    technologies: ['Python', 'OpenAI API', 'Internet Search'],
-    features: [
-      'AI-powered conversational interface',
-      'OpenAI API integration',
-      'Internet search capability',
-      'Python-based implementation',
-    ],
-    limitationNote:
-      'Scope note: This application does not have laptop file access, local file management, or autonomous computer control.',
-    iconKey: 'bot',
-  },
-  {
-    id: 'smart-inventory',
-    title: 'Smart Inventory Management System',
-    category: 'Python Application',
-    filterGroup: 'python',
-    description:
-      'Console inventory and asset management application built in Python with OOP architecture and JSON data persistence.',
-    technologies: ['Python', 'JSON', 'OOP'],
-    features: [
-      'Add products and update stock',
-      'Delete products and search inventory',
-      'Track product prices',
-      'Generate inventory reports',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'Smart_Inventory_System',
-    iconKey: 'package',
-  },
-  {
-    id: 'student-analyzer',
-    title: 'Student Performance Analyzer',
-    category: 'Data Analysis',
-    filterGroup: 'ai-data',
-    description:
-      'Python and NumPy utility to process student marks, compute totals and averages, and assign grades automatically.',
-    technologies: ['Python', 'NumPy'],
-    features: [
-      'Accept student names and subject names',
-      'Store marks and calculate totals and averages',
-      'Identify minimum, maximum, and top-performing student',
-      'Automatic grade assignment via conditional logic',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'python-project',
-    iconKey: 'barChart',
-  },
-  {
-    id: 'expense-tracker',
-    title: 'Personal Expense Tracker',
-    category: 'Python Application',
-    filterGroup: 'python',
-    description:
-      'CSV-backed Python CLI tracker to record daily expenses, filter entries, and summarize spending by category.',
-    technologies: ['Python', 'CSV'],
-    features: [
-      'Add and view expenses',
-      'Filter expenses by category and date',
-      'Generate category-wise spending summaries',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'expensestracker',
-    iconKey: 'wallet',
-  },
-  {
-    id: 'hangman-game',
-    title: 'Hangman Game',
-    category: 'Python Game',
-    filterGroup: 'python',
-    description:
-      'Terminal word-guessing game featuring ASCII Hangman graphics, attempt limits, and replay support.',
-    technologies: ['Python', 'Random', 'Sets', 'Loops'],
-    features: [
-      'Random word selection & ASCII Hangman graphics',
-      'Six incorrect attempts limit',
-      'Letter tracking & duplicate guess prevention',
-      'Win/lose conditions and replay option',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'hangman.py',
-    iconKey: 'gamepad',
-  },
-  {
-    id: 'calculator-converter',
-    title: 'Interactive Calculator & Unit Converter',
-    category: 'Python Application',
-    filterGroup: 'python',
-    description:
-      'Python CLI tool combining standard arithmetic with currency, distance, and temperature conversions.',
-    technologies: ['Python', 'Input Validation'],
-    features: [
-      'Basic arithmetic operations',
-      'Currency conversion',
-      'Kilometres-to-miles conversion',
-      'Celsius-to-Fahrenheit conversion with input validation',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'calculator',
-    iconKey: 'calculator',
-  },
-  {
-    id: 'number-word-counter',
-    title: 'Number Guessing Game & Word Counter',
-    category: 'Python Application',
-    filterGroup: 'python',
-    description:
-      'Menu-driven Python application pairing a guided number guessing game with regex-assisted text metrics.',
-    technologies: ['Python', 'Regular Expressions', 'Loops', 'Functions'],
-    features: [
-      'Random number generation with hints and attempt tracking',
-      'Input validation',
-      'Word, character, and sentence counting',
-      'Menu-driven interface',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/python-project',
-    repoLabel: 'numbergessing',
-    iconKey: 'hash',
-  },
-  {
-    id: 'atm-management',
-    title: 'ATM Management System',
-    category: 'C Programming',
-    filterGroup: 'c',
-    description:
-      'Modular C program implementing core banking operations with balance safeguards.',
-    technologies: ['C', 'Modular Functions'],
-    features: [
-      'Deposit and withdraw workflows',
-      'Balance checking',
-      'Prevents transactions exceeding available balance',
-      'Modular programming using functions',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/C-Projects',
-    repoLabel: 'C-Projects',
-    iconKey: 'landmark',
-  },
-  {
-    id: 'c-calculator',
-    title: 'Calculator with Error Handling',
-    category: 'C Programming',
-    filterGroup: 'c',
-    description:
-      'Switch-case C calculator enforcing safe arithmetic validation for invalid operators and division by zero.',
-    technologies: ['C', 'Switch-Case', 'Error Handling'],
-    features: [
-      'Arithmetic operations',
-      'Switch-case implementation',
-      'Division-by-zero handling',
-      'Invalid operator handling',
-    ],
-    repoUrl: 'https://github.com/meghnathvarande2-oss/C-Projects',
-    repoLabel: 'C-Projects',
-    iconKey: 'divide',
-  },
+  { id: 'megh-ai', title: 'Megh AI — Personal AI Assistant', category: 'AI Assistant', filterGroup: 'ai-data', description: 'A Python personal AI assistant that integrates an external AI service through the OpenRouter API to process user requests.', technologies: ['Python', 'OpenRouter API'], features: ['External AI service integration', 'Command handling', 'Reusable application components'], iconKey: 'bot' },
+  { id: 'smart-inventory', title: 'Smart Inventory Management System', category: 'Python Application', filterGroup: 'python', description: 'A Python inventory application with JSON-based data storage and stock and price tracking.', technologies: ['Python', 'JSON'], features: ['Add, update, delete, and search products', 'Track stock and prices', 'Generate reports'], repoUrl: 'https://github.com/meghnathvarande2-oss/python-project/tree/main/Smart_Inventory_System', repoLabel: 'Smart_Inventory_System', iconKey: 'package' },
+  { id: 'student-management', title: 'Student Management System', category: 'Java Application', filterGroup: 'python', description: 'A menu-driven Java application for managing student records with object-oriented design and file handling.', technologies: ['Java', 'OOP', 'File Handling'], features: ['Add, update, search, and delete student records', 'Organize code with classes, objects, and methods', 'Persist student information using files'], iconKey: 'calculator' },
+  { id: 'sales-analysis', title: 'Sales and Customer Analysis', category: 'Data Analysis', filterGroup: 'ai-data', description: 'A relational database analysis of customer, product, and transaction data using MySQL queries.', technologies: ['SQL', 'MySQL'], features: ['Use JOINs and aggregate functions', 'Explore trends with GROUP BY and HAVING', 'Use subqueries and CASE statements to examine customer segments'], iconKey: 'barChart' },
+  { id: 'student-analyzer', title: 'Student Performance Analyzer', category: 'Data Analysis', filterGroup: 'ai-data', description: 'A Python project that processes student performance data with NumPy and summarizes numerical results.', technologies: ['Python', 'NumPy'], features: ['Process student performance data', 'Summarize numerical results for review'], iconKey: 'divide' },
 ];
 
 export const PRIMARY_CERTIFICATIONS: CertificationItem[] = [
-  {
-    id: 'kaggle-python',
-    title: 'Python',
-    issuer: 'Kaggle',
-    issuerKey: 'kaggle',
-    issuedDate: 'Nov 2026',
-    credentialUrl: 'https://www.kaggle.com/learn/certification/meghnathvarande/python',
-    statusLabel: 'View Credential',
-  },
-  {
-    id: 'anthropic-fluency',
-    title: 'AI Fluency for Students',
-    issuer: 'Anthropic',
-    issuerKey: 'anthropic',
-    issuedDate: 'Nov 2026',
-    statusLabel: 'Credential Link Pending',
-  },
-  {
-    id: 'google-simplilearn-genai',
-    title: 'Introduction to Generative AI Studio',
-    issuer: 'Google & Simplilearn',
-    issuerKey: 'google-simplilearn',
-    credentialUrl:
-      'https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIzODE0IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTA4NDA3MDdfMTEwMDkyMzZfMTc5MTIwOTE2NDM1Mi5wbmcifQ%3D%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F6757%2FIntroduction-to-Generative-AI-Studio%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1654734451814240021&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVD0i28PJIzCqNMkuyrytKTUstKsrMS49PKsovL04tsvXJzMtOTfHMAwBoaqhbQQAAAA%3D%3D',
-    statusLabel: 'View Credential',
-  },
-  {
-    id: 'microsoft-copilot',
-    title: 'Transform Ideas into Action with Copilot Chat (Basic)',
-    issuer: 'Microsoft',
-    issuerKey: 'microsoft',
-    credentialUrl:
-      'https://learn.microsoft.com/en-in/users/meghnathvarande/achievements/h2f33298?ref=https%3A%2F%2Fwww.linkedin.com%2F',
-    statusLabel: 'View Credential',
-  },
-  {
-    id: 'openai-foundations',
-    title: 'AI Foundations',
-    issuer: 'OpenAI Academy',
-    issuerKey: 'openai',
-    credentialUrl: 'https://oaiacademy.credential.net/9f2b7c06-fcfd-4bd1-9cdc-d3a6240d22ec#acc.uF4iSTBJ',
-    statusLabel: 'View Credential',
-  },
-  {
-    id: 'amd-ai',
-    title: 'AI on AMD',
-    issuer: 'AMD AI Academy',
-    issuerKey: 'amd',
-    issuedDate: 'Nov 2026',
-    statusLabel: 'Credential Link Pending',
-  },
+  { id: 'openai-foundations', title: 'AI Foundations Learning Path', issuer: 'OpenAI Academy', issuerKey: 'openai', statusLabel: 'Completed' },
+  { id: 'anthropic-fluency', title: 'AI Fluency for Students', issuer: 'Anthropic', issuerKey: 'anthropic', statusLabel: 'Completed' },
+  { id: 'kaggle-python', title: 'Python', issuer: 'Kaggle', issuerKey: 'kaggle', statusLabel: 'Completed' },
+  { id: 'microsoft-ai-tasks', title: 'Use AI for Everyday Tasks', issuer: 'Microsoft', issuerKey: 'microsoft', statusLabel: 'Completed' },
+];
+
+export const ADDITIONAL_CERTIFICATIONS: {
+  issuer: string;
+  issuerKey: 'ibm' | 'microsoft' | 'coursera' | 'tcs' | 'hp';
+  title: string;
+  issuedDate?: string;
+}[] = [
+  { issuer: 'IBM SkillsBuild', issuerKey: 'ibm', title: 'Foundations in Generative AI' },
+  { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Work Smarter with Copilot' },
+  { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Write Effective Prompts' },
+  { issuer: 'Microsoft', issuerKey: 'microsoft', title: 'Copilot 360 Basics' },
+  { issuer: 'Coursera', issuerKey: 'coursera', title: 'Yuva AI for All' },
 ];
 
 export const ADDITIONAL_CERTIFICATIONS: {

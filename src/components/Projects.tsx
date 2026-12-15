@@ -34,9 +34,8 @@ const PROJECT_ICON_MAP: Record<ProjectItem['iconKey'], typeof Bot> = {
 
 const FILTER_OPTIONS: { id: FilterType; label: string }[] = [
   { id: 'all', label: `All (${PROJECTS.length})` },
-  { id: 'ai-data', label: 'AI & Data (2)' },
-  { id: 'python', label: 'Python Apps (5)' },
-  { id: 'c', label: 'C Programming (2)' },
+  { id: 'ai-data', label: `AI & Data (${PROJECTS.filter((p) => p.filterGroup === 'ai-data').length})` },
+  { id: 'python', label: `Applications (${PROJECTS.filter((p) => p.filterGroup === 'python').length})` },
 ];
 
 /**
@@ -76,7 +75,7 @@ export function Projects() {
             </h2>
           </div>
           <p className="section-subtitle">
-            Hands-on AI, data analysis, Python, and C programming projects. Scroll horizontally
+            Projects in AI, data analysis, Python, and Java. Scroll horizontally
             across the cards or filter by category.
           </p>
         </div>
